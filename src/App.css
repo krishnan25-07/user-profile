@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #eef0f3;
+  font-family: Arial, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-container {
+  text-align: center;
+}
+
+.home-container h1 {
+  font-size: 35px;
+  color: black;
+  margin-bottom: 40px;
+}
+
+.student-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.student-card {
+  width: 180px;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  text-decoration: none;
+  color: #3a404b;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.student-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+}
+
+.icon {
+  font-size: 20px;
+  padding-top: 5px;
+}
+
+.loading-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 100%;
+  color: #556880;
+}
+
+.profile-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-card {
+  width: 400px;
+
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 40px;
+
+  text-align: center;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.profile-icon {
+  width: 100px;
+  height: 100px;
+
+  margin: auto;
+
+  border-radius: 50%;
+
+  background: #f2f2f2;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 50px;
+}
+
+.profile-name {
+  font-size: 32px;
+  color: #243b5a;
+
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.profile-about {
+  color: #555;
+  font-size: 18px;
+
+  margin-bottom: 30px;
+}
+
+.profile-details {
+  text-align: left;
+}
+
+.profile-details p {
+  margin: 12px 0;
+  font-size: 18px;
+}
+
+.back-btn {
+  display: block;
+  width: fit-content;
+  margin: 30px auto 0;
+  
+  padding: 12px 25px;
+
+  background: #1976d2;
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 8px;
+}
+
+.back-btn:hover {
+  background: #1565c0;
+}
